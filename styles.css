@@ -1,0 +1,211 @@
+body {
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*.mother {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}*/
+
+.planet-1 {
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(90deg, rgb(238, 37, 238), rgb(241, 236, 236));
+    border-radius: 50%;
+    position: absolute;
+    top: 90px;
+    left: 370px;
+}
+
+
+
+.planet-2 {
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(270deg, rgb(238, 37, 238), rgb(241, 236, 236));
+    border-radius: 50%;
+    position: absolute;
+    top: 400px;
+    left: 900px;
+}
+
+.card {
+    width: 600px;
+    height: 350px;
+    border-radius: 40px;
+    background-color: rgba(240, 248, 255, 0.192);
+    backdrop-filter: blur(15px);
+    z-index: 1;
+    transition: all 1s ease;
+    
+}
+
+.red {
+    background-color: rgba(199, 29, 29, 0.918);
+  width: 50px;
+  height: 50px;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+.yellow {
+    background-color: rgba(247, 165, 13, 0.753);
+    width: 50px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    left: 30px;
+    
+}
+.red-yellow {
+    display: flex;
+
+}
+
+.line-1 {
+    position: relative;
+    top: 35px;
+    left: 40px;
+    display: flex;
+}
+
+.sim-card {
+    
+}
+
+.master {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+    color: rgb(241, 236, 236);
+    margin: 15px 60px;
+}
+
+.sim-card {
+    margin-right: 25px;
+    margin-left: 145px;
+}
+
+.line-2 {
+    font-size: 16px;
+    color: rgb(241, 236, 236);
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    left: 40px;
+    top: 155px;
+}
+
+.line-3 {
+    font-size: 28px;
+    color: rgb(241, 236, 236);
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    left: 40px;
+    top: 185px;
+}
+
+.line-4 {
+    font-size: 17px;
+    color: rgb(241, 236, 236);
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    left: 475px;
+    top: 230px;
+}
+.line-5 {
+    width: 510px;
+    height: 30px;
+    font-size: 20px;
+    color: rgb(241, 236, 236);
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    left: 40px;
+    top: 260px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+
+.card:hover {
+    transform: rotateY(180deg);
+
+}
+
+.card:hover .line-1, .card:hover .line-2, .card:hover .line-3, .card:hover .line-4, .card:hover .line-5 {
+    visibility: hidden;
+}
+
+
+.card .backline-1, .card .backline-2, .card .backline-3, .card .backline-4 {
+    visibility: hidden;
+}
+
+.card:hover .backline-1, .card:hover .backline-2, .card:hover .backline-3, .card:hover .backline-4 {
+    visibility: visible;
+}
+
+.card:hover .backline-1 {
+    transform: rotateY(180deg);
+    color:rgb(241, 236, 236);
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card:hover .backline-2 {
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    margin-top: 25px;
+}
+
+.card:hover .backline-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px
+}
+
+.blank-white {
+    width: 400px;
+    height: 45px;
+    background-color: rgb(241, 236, 236);
+    border-radius: 10px;
+    z-index: 1;
+}
+
+.three-digits {
+    transform: rotateY(180deg);
+    width: 50px;
+    height: 30px;
+    border-radius: 0 5px 5px 0;
+    background-color: beige;
+    margin: auto 0;
+    position: relative;
+    left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.backline-4 {
+    transform: rotateY(180deg);
+    color:rgb(241, 236, 236);
+    display: flex;
+    justify-content: center;
+    margin-left: 25px;
+    margin-right: 25px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 33px;
+    margin-bottom: 20px;
+}
